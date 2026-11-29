@@ -107,3 +107,4 @@ A small log to keep the contribution streak going.
 - 2026-11-29: journal line 17
 - 2026-11-29: follow-up 18
 - 2026-11-29: snapshot 19
+- 2026-11-29: recap 20
