@@ -115,3 +115,4 @@ A small log to keep the contribution streak going.
 - 2026-11-29: closing note 25
 - 2026-11-30: snapshot 1
 - 2026-11-30: scribble 2
+- 2026-11-30: wrap-up 3
