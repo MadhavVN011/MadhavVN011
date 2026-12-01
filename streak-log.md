@@ -126,3 +126,4 @@ A small log to keep the contribution streak going.
 - 2026-12-01: journal line 5
 - 2026-12-01: follow-up 6
 - 2026-12-01: snapshot 7
+- 2026-12-01: recap 8
