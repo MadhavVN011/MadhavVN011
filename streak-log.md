@@ -153,3 +153,4 @@ A small log to keep the contribution streak going.
 - 2026-12-02: note 6
 - 2026-12-02: checkpoint 7
 - 2026-12-02: checkpoint 8
+- 2026-12-02: sign-off 9
