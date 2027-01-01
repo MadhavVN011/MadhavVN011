@@ -638,3 +638,4 @@ A small log to keep the contribution streak going.
 - 2027-01-01: note
 - 2027-01-01: entry 14
 - 2027-01-01: entry 15
+- 2027-01-01: checkpoint
